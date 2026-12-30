@@ -1,6 +1,6 @@
 # Moderalist MCP server
 
-To-do list app. Manage your to-dos from Claude or Cursor: add tasks, set due dates and priorities.
+To-do list app. Manage your to-dos from your AI tools: add tasks, set due dates and priorities.
 
 This page explains how to connect. Moderalist hosts the server, so there is nothing to install.
 
