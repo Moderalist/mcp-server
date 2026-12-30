@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.moderalist/lists",
+  "title": "Moderalist",
+  "description": "To-do list app. Manage your to-dos from Claude or Cursor: add tasks, set due dates and priorities.",
+  "version": "1.0.2",
+  "websiteUrl": "https://moderalist.com/ai-tools/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.moderalist.com/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer and your Moderalist key. Make a key in the app: Settings, AI tools, Make key.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
